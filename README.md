@@ -1,4 +1,4 @@
-<img src="./assets/midnight-rain.gif" width="100%" alt="Midnight Alpha — Fuat coding beside a sleeping wolf pup as rain falls over the city">
+<img src="./assets/winged-alpha-original.gif" width="100%" alt="Midnight Alpha — Fuat coding beside a sleeping wolf pup as rain falls over the city">
 
 # About Me 🪽 <img src="./assets/pulse.svg" width="44" alt="">
 
