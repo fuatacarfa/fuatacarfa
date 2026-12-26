@@ -2,7 +2,7 @@
 
 # About Me 🪽 <img src="./assets/pulse.svg" width="44" alt="">
 
-Hi, I'm **Fuat**. I build tools for the QMS testnet. With [Qsendra](https://github.com/fuatacarfa/qsendra), you can try a QR payment from scan to receipt. With [QMS Pulse](https://github.com/fuatacarfa/qms-pulse-monitor), you can see how the network is running behind the scenes.
+Hi, I'm **Fuat**. I build web apps with TypeScript and Python. I like turning complex network data into simple interfaces people can understand at a glance.
 
 <p>
   <a href="https://x.com/0xFAlpha"><img alt="@0xFAlpha on X" src="https://img.shields.io/badge/@0xFAlpha-081F3E?style=for-the-badge&amp;logo=x&amp;logoColor=4DDFFF"></a>
