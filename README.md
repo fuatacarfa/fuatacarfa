@@ -2,7 +2,7 @@
 
 <h1 align="center">Hey, I'm Fuat 🐺</h1>
 
-<p align="center">I build payment demos and network monitoring tools for the QMS testnet.</p>
+<p align="center"></p>
 
 <p align="center">
   <a href="https://x.com/0xFAlpha"><img alt="@0xFAlpha on X" src="https://img.shields.io/badge/@0xFAlpha-081F3E?style=for-the-badge&amp;logo=x&amp;logoColor=4DDFFF"></a>
