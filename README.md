@@ -1,13 +1,21 @@
 <img src="./assets/midnight-rain.gif" width="100%" alt="Midnight Alpha — Fuat coding beside a sleeping wolf pup as rain falls over the city">
 
-<h1 align="center">Hey, I'm Fuat 🐺</h1>
+# About Me 🪽 <img src="./assets/pulse.svg" width="44" alt="">
 
-<p align="center"></p>
+Hi, I'm **Fuat**. I build tools for the QMS testnet. With [Qsendra](https://github.com/fuatacarfa/qsendra), you can try a QR payment from scan to receipt. With [QMS Pulse](https://github.com/fuatacarfa/qms-pulse-monitor), you can see how the network is running behind the scenes.
 
-<p align="center">
+<p>
   <a href="https://x.com/0xFAlpha"><img alt="@0xFAlpha on X" src="https://img.shields.io/badge/@0xFAlpha-081F3E?style=for-the-badge&amp;logo=x&amp;logoColor=4DDFFF"></a>
   <a href="https://github.com/fuatacarfa?tab=repositories"><img alt="All repositories" src="https://img.shields.io/badge/All_repositories-081F3E?style=for-the-badge&amp;logo=github&amp;logoColor=4DDFFF"></a>
 </p>
+
+## 💻 Tech Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-1264B2?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1264B2?style=for-the-badge&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-1264B2?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-1264B2?style=for-the-badge&logo=next.js&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1264B2?style=for-the-badge&logo=css&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-06778E?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-06778E?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-06778E?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-654B9D?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-654B9D?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-654B9D?style=for-the-badge&logo=vercel&logoColor=white)
 
 ## 🌙 Featured projects
 
@@ -25,19 +33,6 @@
 </td>
 </tr>
 </table>
-
-## ⚡ Tech stack
-
-<p align="center">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-081F3E?style=for-the-badge&amp;logo=typescript&amp;logoColor=4DDFFF">
-  <img alt="React" src="https://img.shields.io/badge/React-081F3E?style=for-the-badge&amp;logo=react&amp;logoColor=4DDFFF">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-081F3E?style=for-the-badge&amp;logo=next.js&amp;logoColor=4DDFFF">
-</p>
-<p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-081F3E?style=for-the-badge&amp;logo=python&amp;logoColor=4DDFFF">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-081F3E?style=for-the-badge&amp;logo=fastapi&amp;logoColor=4DDFFF">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-081F3E?style=for-the-badge&amp;logo=postgresql&amp;logoColor=4DDFFF">
-</p>
 
 ## 🐍 Contribution snake
 
