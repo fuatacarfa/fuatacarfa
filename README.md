@@ -38,3 +38,7 @@
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-081F3E?style=for-the-badge&amp;logo=fastapi&amp;logoColor=4DDFFF">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-081F3E?style=for-the-badge&amp;logo=postgresql&amp;logoColor=4DDFFF">
 </p>
+
+## 🐍 Contribution snake
+
+<img src="./assets/snake.svg" width="100%" alt="A turquoise snake moving through Fuat’s GitHub contribution calendar">
