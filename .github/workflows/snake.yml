@@ -1,0 +1,27 @@
+name: Midnight contribution snake
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/snake.yml']
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: fuatacarfa
+          outputs: |
+            assets/snake.svg?color_snake=#26eeff&color_dots=#171e28,#123557,#126894,#14abcd,#95f6ff
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/snake.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh contribution snake"
+          git push
